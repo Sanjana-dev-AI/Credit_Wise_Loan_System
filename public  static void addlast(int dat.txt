@@ -1,0 +1,12 @@
+public  static void addlast(int data){
+Node newnode=new Node(data);
+Node temp=head;
+while(temp.next !=null){
+temp=temp.next;
+}
+if(temp.next==null){
+temp.next=newnode;
+tail=newnode;
+}
+}
+

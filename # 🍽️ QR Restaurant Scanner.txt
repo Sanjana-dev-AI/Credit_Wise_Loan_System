@@ -1,0 +1,9 @@
+# 🍽️ QR Restaurant Scanner
+
+[![Node.js](https://img.shields.io/badge/Node.js-18.x-green.svg)](https://nodejs.org/)
+[![Express](https://img.shields.io/badge/Express-4.x-blue.svg)](https://expressjs.com/)
+[![Socket.IO](https://img.shields.io/badge/Socket.IO-4.x-black.svg)](https://socket.io/)
+[![QRCode](https://img.shields.io/badge/QRCode-1.5.x-orange.svg)](https://www.npmjs.com/package/qrcode)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> **Revolutionize Your Restaurant Experience with Contactless Ordering!** 🚀

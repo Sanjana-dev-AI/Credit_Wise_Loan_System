@@ -20,7 +20,7 @@ st.markdown("""
 <style>
 
 
-/* ✨ LABEL TEXT */
+/* LABEL TEXT */
 [data-testid="stNumberInput"] label p,
 [data-testid="stSelectbox"] label p {
     display: inline-flex !important;
@@ -33,48 +33,20 @@ st.markdown("""
     font-weight: bold !important;
 }
 
-/* 🌈 LEFT ARROW */
+/* LEFT ARROW */
 [data-testid="stNumberInput"] label p::before,
 [data-testid="stSelectbox"] label p::before {
     content: "<<━━";
-    
-    background: linear-gradient(
-        90deg,
-        red,
-        orange,
-        yellow,
-        lime,
-        cyan,
-        blue,
-        violet
-    );
-
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-
+    color: #00cfff;   /* ⭐ single color */
     font-size: 22px !important;
     font-weight: bold !important;
 }
 
-/* 🌈 RIGHT ARROW */
+/* RIGHT ARROW */
 [data-testid="stNumberInput"] label p::after,
 [data-testid="stSelectbox"] label p::after {
     content: "━━>>";
-
-    background: linear-gradient(
-        90deg,
-        violet,
-        blue,
-        cyan,
-        lime,
-        yellow,
-        orange,
-        red
-    );
-
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-
+    color: #00cfff;   /* ⭐ same single color */
     font-size: 22px !important;
     font-weight: bold !important;
 }
@@ -186,7 +158,7 @@ div[data-testid="stForm"] > div {
 
 /* 📝 Placeholder text black */
 input::placeholder {
-    color: black !important;
+    color: white !important;
     opacity: 1;
 }
 
@@ -204,53 +176,27 @@ div[data-baseweb="select"] {
 
 
 
-/* TEXT INPUT PLACEHOLDER */
-input::placeholder {
-    color: black !important;
-    opacity: 1 !important;
-}
-
-/* TEXT INPUT BOX TEXT */
-div[data-testid="stTextInput"] input {
-    color: black !important;
-}
-
-/* NUMBER INPUT TEXT */
-div[data-testid="stNumberInput"] input {
-    color: black !important;
-}
-
-/* BASEWEB SELECTBOX TEXT (NOT REAL PLACEHOLDER BUT UI TEXT) */
-div[data-baseweb="select"] * {
-    color: black !important;
-}
-
-/* DROPDOWN OPTIONS */
-div[role="listbox"] * {
-    color: black !important;
-}
-
-
-
-
-
-
-
-
 /* NORMAL TEXT */
 label, p, h1, h2, h3, h4, h5, h6, span {
     color: white !important;
 }
 
-/* INPUT TEXT */
 input, textarea {
+    color: white !important;
+}
+/* NUMBER INPUT BACKGROUND WHITE + TEXT BLACK */
+[data-testid="stNumberInput"] input {
+    background-color: white !important;
     color: black !important;
+    border-radius: 8px !important;
 }
 
-/* PLACEHOLDER */
-input::placeholder {
-    color: gray !important;
+/* PLACEHOLDER / VALUE TEXT BLACK */
+[data-testid="stNumberInput"] input::placeholder {
+    color: black !important;
+    opacity: 1 !important;
 }
+
 
 /* SELECTBOX SELECTED VALUE */
 div[data-baseweb="select"] > div {
@@ -279,7 +225,6 @@ div[role="option"]:hover {
     background-color: #f1f1f1 !important;
     color: black !important;
 }
-
 
 
 
@@ -452,7 +397,7 @@ feature_order = [
 # =========================
 st.title("🏦 CreditWise AI Loan Predictor")
 
-st.write("🚀 Smart AI checks your loan eligibility in seconds")
+st.write("Smart AI checks your loan eligibility in seconds")
 
 import random
 import streamlit as st
