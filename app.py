@@ -20,6 +20,8 @@ st.markdown("""
 <style>
 
 
+
+
 /* LABEL TEXT */
 [data-testid="stNumberInput"] label p,
 [data-testid="stSelectbox"] label p {
@@ -397,8 +399,11 @@ feature_order = [
 # =========================
 st.title("🏦 CreditWise AI Loan Predictor")
 
+<<<<<<< HEAD
 st.write("Smart AI checks your loan eligibility in seconds")
 
+=======
+>>>>>>> 5804969 (Update README with screenshot and resolve app conflict)
 import random
 import streamlit as st
 
